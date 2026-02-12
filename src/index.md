@@ -12,7 +12,7 @@ You can add some [plugins](https://www.bridgetownrb.com/plugins/) to get started
 
 Be sure to check out the [Bridgetown Discord chat](https://discord.gg/4E6hktQGz4) if you have questions or are looking for helpful tips & tricks.
 
-_Have fun and **good luck**!_
+_Have fun and **good luck** nubs!_
 
 ----
 
